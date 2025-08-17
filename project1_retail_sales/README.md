@@ -63,8 +63,9 @@ Example:
 ---
 
 ## 📬 Connect With Me
-**Medium**: https://medium.com/@samikshajagne2
-**Kaggle**: https://www.kaggle.com/samikshajagne
-**LinkedIn**: https://www.linkedin.com/in/samiksha-jagne/
-**GitHub**: https://github.com/samikshajagne
+- **Medium**: https://medium.com/@samikshajagne2
+- **Kaggle**: https://www.kaggle.com/samikshajagne 
+- **LinkedIn**: https://www.linkedin.com/in/samiksha-jagne/
+- **GitHub**:   https://github.com/samikshajagne
+
  
